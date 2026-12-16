@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.venv/
+venv/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+
+# Logs / temp
+*.log
+*.tmp
+tmp/
+
+# Local browser / automation artifacts
+.playwright-mcp/
+
+# Avoid accidentally committing generated reports / exports / personal screenshots copied into the repo
+report_payload*.json
+dashboard_*.html
+avatars.json
+*.jsonl
+docs/demo/annual-review/
+docs/annual-report-upgrade.md
+
+# …but the脱敏 Demo 数据是故意提交的（虚构、无真实信息）
+!docs/sample/messages_sample.jsonl
