@@ -1826,7 +1826,7 @@ class SlideDeck {
         ctx.fill();
         ctx.fillStyle = C.green;
         ctx.font = `700 20px ${FONT}`;
-        ctx.fillText('WeMemo · 微光年报', lx + 14, promoY + 63);
+        ctx.fillText('WeMemo · 微信年度报告', lx + 14, promoY + 63);
 
         ctx.fillStyle = C.ink;
         ctx.font = `800 34px ${FONT}`;
@@ -1844,7 +1844,7 @@ class SlideDeck {
         ctx.fillStyle = C.faint;
         ctx.font = `600 24px ${FONT}`;
         ctx.textAlign = 'center';
-        ctx.fillText('WeMemo · 微光年报 · 本地离线生成', W / 2, H - 72);
+        ctx.fillText('WeMemo · 微信年度报告 · 本地离线生成', W / 2, H - 72);
         ctx.textAlign = 'left';
       }
 
@@ -3507,7 +3507,7 @@ def _slide_farewell(overview=None, annual=None):
           {av_lg}
           <div>
             <div class="fw-user-t">{esc(year)} 年度微信存档</div>
-            <div class="fw-user-s">{esc(f"{annual.get('start_date', '').replace('-', '.')} – {annual.get('end_date', '').replace('-', '.')}" if annual.get("start_date") and annual.get("end_date") else "WeMemo · 微光年报")}</div>
+            <div class="fw-user-s">{esc(f"{annual.get('start_date', '').replace('-', '.')} – {annual.get('end_date', '').replace('-', '.')}" if annual.get("start_date") and annual.get("end_date") else "WeMemo · 微信年度报告")}</div>
           </div>
         </div>
         <div class="fw-metrics">
@@ -3632,7 +3632,7 @@ def build_slides_html(payload):
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="color-scheme" content="light dark" />
 <script>try{{document.querySelector('meta[name="color-scheme"]').content=localStorage.getItem('wememo-color-scheme')??'light dark';}}catch(e){{}}</script>
-<title>我的微信年度聊天报告 · WeMemo 微光年报</title>
+<title>我的微信年度聊天报告 · WeMemo 微信年度报告</title>
 <style>{SLIDES_CSS}</style>
 </head>
 <body>
@@ -3640,7 +3640,7 @@ def build_slides_html(payload):
 <div class="progress-bar" id="progressBar"></div>
 <div class="wx-top-brand">
   <svg viewBox="0 0 24 24" fill="#07c160" aria-hidden="true"><path d="M8.5 4C4.9 4 2 6.5 2 9.6c0 1.8 1 3.4 2.5 4.4l-.6 2.1 2.2-1.1c.8.2 1.6.3 2.4.3.3 0 .6 0 .9-.1-.2-.6-.3-1.2-.3-1.8 0-3 2.8-5.4 6.3-5.4.3 0 .6 0 .9.1C15.6 5.7 12.3 4 8.5 4zm7.4 5.2c-3 0-5.4 2-5.4 4.5s2.4 4.5 5.4 4.5c.7 0 1.3-.1 1.9-.3l1.8.9-.5-1.7c1.3-.8 2.2-2.1 2.2-3.4 0-2.5-2.4-4.5-5.4-4.5z"/></svg>
-  <span>WeMemo · 微光年报</span>
+  <span>WeMemo · 微信年度报告</span>
 </div>
 <div class="top-right-bar">
   <button type="button" class="theme-btn" id="tocToggle" aria-expanded="false" aria-controls="tocPanel">目录</button>

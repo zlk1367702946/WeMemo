@@ -77,7 +77,7 @@ class CollectorsAndWebUITests(unittest.TestCase):
             with urllib.request.urlopen(base + "/", timeout=5) as r:
                 body = r.read().decode("utf-8")
                 self.assertEqual(r.status, 200)
-                self.assertIn("WeMemo · 微光年报", body)
+                self.assertIn("WeMemo · 微信年度报告", body)
                 self.assertIn("预览示例报告", body)
 
             # 2. Reject non-localhost Host header (DNS rebinding guard)

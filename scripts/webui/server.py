@@ -121,7 +121,7 @@ def _generate_report_from_jsonl(job_id, jsonl_path, out_report_dir=DEFAULT_REPOR
     ov = payload.get("overview") or {}
     ann = (payload.get("sections") or {}).get("annual") or {}
     year = ann.get("year") or "2026"
-    dl_name = f"WeMemo_微光年报_{'示例' if is_demo else year}.html"
+    dl_name = f"WeMemo_微信年度报告_{'示例' if is_demo else year}.html"
     rid = STATE.register_report(html_out, dl_name)
 
     return {
@@ -391,7 +391,7 @@ def serve(port=8765, open_browser=True):
     bound_port = httpd.server_address[1]
     url = f"http://127.0.0.1:{bound_port}/"
     print("=" * 52)
-    print("WeMemo · 微光年报（本地向导）已启动")
+    print("WeMemo · 微信年度报告（本地向导）已启动")
     print(f"访问地址: {url}")
     print("仅监听本机 127.0.0.1 · 按 Ctrl+C 停止")
     print("=" * 52)

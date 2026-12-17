@@ -1,5 +1,5 @@
 #!/bin/bash
-# WeMemo（微光年报）macOS 双击启动器
+# WeMemo（微信年度报告）macOS 双击启动器
 set -e
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -21,5 +21,5 @@ else
   exit 1
 fi
 
-echo "正在启动 WeMemo · 微光年报..."
+echo "正在启动 WeMemo · 微信年度报告..."
 exec "$PYTHON_BIN" "$DIR/wechat_insight_cli.py" ui
